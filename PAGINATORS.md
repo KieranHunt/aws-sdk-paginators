@@ -1081,6 +1081,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | GetSimilarProfiles | NextToken | NextToken |
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListDomainLayouts | NextToken | NextToken |
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListDomainObjectTypes | NextToken | NextToken |
+| [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListDomainReplicaDefinitions | NextToken | NextToken |
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListEventStreams | NextToken | NextToken |
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListEventTriggers | NextToken | NextToken |
 | [customerprofiles](https://github.com/aws/aws-sdk-java-v2/blob/master/services/customerprofiles/src/main/resources/codegen-resources/paginators-1.json) | ListIntentTypes | NextToken | NextToken |
@@ -2508,6 +2509,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [marketplacediscovery](https://github.com/aws/aws-sdk-java-v2/blob/master/services/marketplacediscovery/src/main/resources/codegen-resources/paginators-1.json) | SearchFacets | nextToken | nextToken |
 | [marketplacediscovery](https://github.com/aws/aws-sdk-java-v2/blob/master/services/marketplacediscovery/src/main/resources/codegen-resources/paginators-1.json) | SearchListings | nextToken | nextToken |
 | [marketplaceentitlement](https://github.com/aws/aws-sdk-java-v2/blob/master/services/marketplaceentitlement/src/main/resources/codegen-resources/paginators-1.json) | GetEntitlements | NextToken | NextToken |
+| [marketplacereporting](https://github.com/aws/aws-sdk-java-v2/blob/master/services/marketplacereporting/src/main/resources/codegen-resources/paginators-1.json) | ListDataSubscriptions | nextToken | nextToken |
 | [mediaconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/mediaconnect/src/main/resources/codegen-resources/paginators-1.json) | ListBridges | NextToken | NextToken |
 | [mediaconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/mediaconnect/src/main/resources/codegen-resources/paginators-1.json) | ListDestinationEndpoints | NextToken | NextToken |
 | [mediaconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/mediaconnect/src/main/resources/codegen-resources/paginators-1.json) | ListEntitlements | NextToken | NextToken |
@@ -2912,6 +2914,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [partnercentralaccount](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralaccount/src/main/resources/codegen-resources/paginators-1.json) | ListConnectionInvitations | NextToken | NextToken |
 | [partnercentralaccount](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralaccount/src/main/resources/codegen-resources/paginators-1.json) | ListConnections | NextToken | NextToken |
 | [partnercentralaccount](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralaccount/src/main/resources/codegen-resources/paginators-1.json) | ListPartners | NextToken | NextToken |
+| [partnercentralanalytics](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralanalytics/src/main/resources/codegen-resources/paginators-1.json) | ListDataSubscriptions | nextToken | nextToken |
 | [partnercentralbenefits](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralbenefits/src/main/resources/codegen-resources/paginators-1.json) | ListBenefitAllocations | NextToken | NextToken |
 | [partnercentralbenefits](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralbenefits/src/main/resources/codegen-resources/paginators-1.json) | ListBenefitApplications | NextToken | NextToken |
 | [partnercentralbenefits](https://github.com/aws/aws-sdk-java-v2/blob/master/services/partnercentralbenefits/src/main/resources/codegen-resources/paginators-1.json) | ListBenefits | NextToken | NextToken |
