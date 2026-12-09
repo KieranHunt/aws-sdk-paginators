@@ -3338,6 +3338,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListServiceEvents | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListServiceFunctions | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListServices | nextToken | nextToken |
+| [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListServiceScoreEvents | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListServiceTopologyEdges | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListSystemEvents | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListSystems | nextToken | nextToken |
