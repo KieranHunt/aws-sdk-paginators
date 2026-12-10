@@ -1693,6 +1693,8 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [emrserverless](https://github.com/aws/aws-sdk-java-v2/blob/master/services/emrserverless/src/main/resources/codegen-resources/paginators-1.json) | ListJobRunAttempts | nextToken | nextToken |
 | [emrserverless](https://github.com/aws/aws-sdk-java-v2/blob/master/services/emrserverless/src/main/resources/codegen-resources/paginators-1.json) | ListJobRuns | nextToken | nextToken |
 | [emrserverless](https://github.com/aws/aws-sdk-java-v2/blob/master/services/emrserverless/src/main/resources/codegen-resources/paginators-1.json) | ListSessions | nextToken | nextToken |
+| [endusermessaging](https://github.com/aws/aws-sdk-java-v2/blob/master/services/endusermessaging/src/main/resources/codegen-resources/paginators-1.json) | ListAgreementAcceptances | nextToken | nextToken |
+| [endusermessaging](https://github.com/aws/aws-sdk-java-v2/blob/master/services/endusermessaging/src/main/resources/codegen-resources/paginators-1.json) | ListAgreements | nextToken | nextToken |
 | [endusermessaging](https://github.com/aws/aws-sdk-java-v2/blob/master/services/endusermessaging/src/main/resources/codegen-resources/paginators-1.json) | ListBrandProfileAttributes | nextToken | nextToken |
 | [endusermessaging](https://github.com/aws/aws-sdk-java-v2/blob/master/services/endusermessaging/src/main/resources/codegen-resources/paginators-1.json) | ListBrandProfiles | nextToken | nextToken |
 | [endusermessaging](https://github.com/aws/aws-sdk-java-v2/blob/master/services/endusermessaging/src/main/resources/codegen-resources/paginators-1.json) | ListJobs | nextToken | nextToken |
@@ -2036,6 +2038,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [interconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/interconnect/src/main/resources/codegen-resources/paginators-1.json) | ListAttachPoints | nextToken | nextToken |
 | [interconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/interconnect/src/main/resources/codegen-resources/paginators-1.json) | ListConnections | nextToken | nextToken |
 | [interconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/interconnect/src/main/resources/codegen-resources/paginators-1.json) | ListEnvironments | nextToken | nextToken |
+| [interconnect](https://github.com/aws/aws-sdk-java-v2/blob/master/services/interconnect/src/main/resources/codegen-resources/paginators-1.json) | ListPartnerAvailabilitySearches | nextToken | nextToken |
 | [internetmonitor](https://github.com/aws/aws-sdk-java-v2/blob/master/services/internetmonitor/src/main/resources/codegen-resources/paginators-1.json) | GetQueryResults | NextToken | NextToken |
 | [internetmonitor](https://github.com/aws/aws-sdk-java-v2/blob/master/services/internetmonitor/src/main/resources/codegen-resources/paginators-1.json) | ListHealthEvents | NextToken | NextToken |
 | [internetmonitor](https://github.com/aws/aws-sdk-java-v2/blob/master/services/internetmonitor/src/main/resources/codegen-resources/paginators-1.json) | ListInternetEvents | NextToken | NextToken |
@@ -2859,6 +2862,8 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListApplications | nextToken | nextToken |
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListDomainMaintenances | NextToken | NextToken |
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListDomainsForPackage | NextToken | NextToken |
+| [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListIngestionJobs | NextToken | NextToken |
+| [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListIngestionStreams | NextToken | NextToken |
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListInstanceTypeDetails | NextToken | NextToken |
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListPackagesForDomain | NextToken | NextToken |
 | [opensearch](https://github.com/aws/aws-sdk-java-v2/blob/master/services/opensearch/src/main/resources/codegen-resources/paginators-1.json) | ListScheduledActions | NextToken | NextToken |
