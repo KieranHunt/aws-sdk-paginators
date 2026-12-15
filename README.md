@@ -2,4 +2,4 @@
 
 A comprehensive catalogue of all paginators defined in the AWS SDKs, automatically updated daily via GitHub Actions.
 
-**4123 paginators** across **394 services** — see the full list in [PAGINATORS.md](./PAGINATORS.md).
+**4135 paginators** across **394 services** — see the full list in [PAGINATORS.md](./PAGINATORS.md).

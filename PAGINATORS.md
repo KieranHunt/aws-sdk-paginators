@@ -1043,8 +1043,18 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListEnvironments | nextToken | nextToken |
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListIntegrations | nextToken | nextToken |
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPackageDecisions | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestActorMessages | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestDiscoveredEndpoints | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestFindings | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestIntegratedResources | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestJobs | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestJobTasks | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentests | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestThreatModelRuns | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListPentestThreats | nextToken | nextToken |
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListSupplyChainPolicies | nextToken | nextToken |
 | [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListSupplyChainPolicyExceptions | nextToken | nextToken |
+| [continuum](https://github.com/aws/aws-sdk-java-v2/blob/master/services/continuum/src/main/resources/codegen-resources/paginators-1.json) | ListTargetDomains | nextToken | nextToken |
 | [controlcatalog](https://github.com/aws/aws-sdk-java-v2/blob/master/services/controlcatalog/src/main/resources/codegen-resources/paginators-1.json) | ListCommonControls | NextToken | NextToken |
 | [controlcatalog](https://github.com/aws/aws-sdk-java-v2/blob/master/services/controlcatalog/src/main/resources/codegen-resources/paginators-1.json) | ListControlMappings | NextToken | NextToken |
 | [controlcatalog](https://github.com/aws/aws-sdk-java-v2/blob/master/services/controlcatalog/src/main/resources/codegen-resources/paginators-1.json) | ListControls | NextToken | NextToken |
@@ -3355,6 +3365,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListTests | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListTestSources | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListTestTemplates | nextToken | nextToken |
+| [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListTestTemplateVersions | nextToken | nextToken |
 | [resiliencehubv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resiliencehubv2/src/main/resources/codegen-resources/paginators-1.json) | ListUserJourneys | nextToken | nextToken |
 | [resourceexplorer2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resourceexplorer2/src/main/resources/codegen-resources/paginators-1.json) | GetResourceExplorerSetup | NextToken | NextToken |
 | [resourceexplorer2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/resourceexplorer2/src/main/resources/codegen-resources/paginators-1.json) | ListIndexes | NextToken | NextToken |
@@ -3389,6 +3400,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListHealthCheckSources | NextToken | NextToken |
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListHostedZoneChangeBatches | NextToken | NextToken |
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListHostedZones | Marker | NextMarker |
+| [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListHostedZonesByVPC | NextToken | NextToken |
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListQueryLoggingConfigs | NextToken | NextToken |
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListResourceRecordSetChanges | NextToken | NextToken |
 | [route53](https://github.com/aws/aws-sdk-java-v2/blob/master/services/route53/src/main/resources/codegen-resources/paginators-1.json) | ListResourceRecordSetProtections | NextToken | NextToken |
