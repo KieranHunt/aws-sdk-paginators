@@ -2347,6 +2347,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListAliases | Marker | NextMarker |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListCapacityProviders | Marker | NextMarker |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListCodeSigningConfigs | Marker | NextMarker |
+| [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListDurableExecutionJobs | Marker | NextMarker |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListDurableExecutionsByFunction | Marker | NextMarker |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListEventSourceMappings | Marker | NextMarker |
 | [lambda](https://github.com/aws/aws-sdk-java-v2/blob/master/services/lambda/src/main/resources/codegen-resources/paginators-1.json) | ListFunctionEventInvokeConfigs | Marker | NextMarker |
@@ -3723,6 +3724,7 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListExportJobs | NextToken | NextToken |
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListImportJobs | NextToken | NextToken |
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListMultiRegionEndpoints | NextToken | NextToken |
+| [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListRecommendationEvents | NextToken | NextToken |
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListRecommendations | NextToken | NextToken |
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListReputationEntities | NextToken | NextToken |
 | [sesv2](https://github.com/aws/aws-sdk-java-v2/blob/master/services/sesv2/src/main/resources/codegen-resources/paginators-1.json) | ListResourceTenants | NextToken | NextToken |
