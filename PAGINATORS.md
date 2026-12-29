@@ -2323,6 +2323,12 @@ The following table contains all known paginators in the AWS SDKs. This file is 
 | [kinesisvideo](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesisvideo/src/main/resources/codegen-resources/paginators-1.json) | ListStreams | NextToken | NextToken |
 | [kinesisvideoarchivedmedia](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesisvideoarchivedmedia/src/main/resources/codegen-resources/paginators-1.json) | GetImages | NextToken | NextToken |
 | [kinesisvideoarchivedmedia](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kinesisvideoarchivedmedia/src/main/resources/codegen-resources/paginators-1.json) | ListFragments | NextToken | NextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListAssignments | nextToken | nextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListCreditPurchases | nextToken | nextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListGroups | nextToken | nextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListProfiles | nextToken | nextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListUsageLimits | nextToken | nextToken |
+| [kiroadmin](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kiroadmin/src/main/resources/codegen-resources/paginators-1.json) | ListUsers | nextToken | nextToken |
 | [kms](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kms/src/main/resources/codegen-resources/paginators-1.json) | DescribeCustomKeyStores | Marker | NextMarker |
 | [kms](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kms/src/main/resources/codegen-resources/paginators-1.json) | ListAliases | Marker | NextMarker |
 | [kms](https://github.com/aws/aws-sdk-java-v2/blob/master/services/kms/src/main/resources/codegen-resources/paginators-1.json) | ListGrants | Marker | NextMarker |
